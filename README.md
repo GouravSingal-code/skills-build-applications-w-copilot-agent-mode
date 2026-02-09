@@ -1,4 +1,4 @@
-# Build applications with GitHub Copilot agent mode
+# HGUAHGIUA uild applications with GitHub Copilot agent mode
 
 <!-- ![](https://github.com/marek5050/skills-build-applications-w-copilot-agent-mode/actions/workflows/0-start-course.yml/badge.svg?branch=main) -->
 <img src="https://github.com/user-attachments/assets/8c45e716-1d95-473b-8923-dbbbf0f924b2" alt="octofit-tracker-app" width="30%" height="30%"/>
